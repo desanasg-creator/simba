@@ -4,7 +4,7 @@
 var APP_CONFIG = {
   id:         "simba",
   nama:       "TESS",
-  subjudul:   "Sistem Informasi Manajemen Barang",
+  subjudul:   "Sistem TESS",
   url:        "https://script.google.com/macros/s/AKfycbyABQpVCpWvlfkzB9cNAKxfzxPCCDX8jMcx9CLMGUCnLm-wmgUYS6kGATElAkWgm-8C/exec",            // GANTI dengan URL /exec aplikasi SIMBA
   warnaUtama: "#0b5ed7",
   warnaAksen: "#2fc3f8",
